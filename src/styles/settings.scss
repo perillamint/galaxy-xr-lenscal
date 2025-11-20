@@ -1,0 +1,32 @@
+/**
+ * src/styles/settings.scss
+ *
+ * Configures SASS variables and Vuetify overwrites
+ */
+
+// https://vuetifyjs.com/features/sass-variables/`
+// @use 'vuetify/settings' with (
+//   $color-pack: false
+// )
+
+.main-container {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  height: 100%;
+}
+
+.lens-row {
+  padding-left: 10em;
+  padding-right: 10em;
+}
+
+.lens-card {
+  height: 100%;
+}
+
+.lens-qr-container {
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
