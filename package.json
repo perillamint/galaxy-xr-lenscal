@@ -16,7 +16,6 @@
     "@mdi/font": "7.4.47",
     "qrcode.vue": "^3.6.0",
     "vue": "^3.5.21",
-    "vue-router": "^4.5.1",
     "vuetify": "^3.10.1"
   },
   "devDependencies": {
@@ -31,7 +30,6 @@
     "typescript": "~5.9.2",
     "unplugin-fonts": "^1.4.0",
     "unplugin-vue-components": "^29.0.0",
-    "unplugin-vue-router": "^0.15.0",
     "vite": "^7.1.5",
     "vite-plugin-vuetify": "^2.1.2",
     "vue-tsc": "^3.0.7"

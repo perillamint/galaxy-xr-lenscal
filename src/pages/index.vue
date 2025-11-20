@@ -56,7 +56,7 @@
     lensJsonStr.value = calibrationJsonBuilder()
   }
 
-  function numberValidator (value: string): string | false {
+  function numberValidator (value: string): string | boolean {
     return value.match(/^-?[0-9]+(.[0-9]{0,2})?$/) == null ? 'ERR' : true
   }
 
